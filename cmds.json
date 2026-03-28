@@ -1,0 +1,242 @@
+[
+    {
+        "linux": "cat",
+        "powershell": "gc",
+        "description": "Exibir conteúdo de arquivo",
+        "example": "gc arquivo.txt"
+    },
+    {
+        "linux": "cd",
+        "powershell": "cd",
+        "description": "Mudar diretório",
+        "example": "cd C:\\pasta"
+    },
+    {
+        "linux": "chmod",
+        "powershell": "icacls / Set-Acl",
+        "description": "Alterar permissões de arquivo",
+        "example": "icacls arquivo.txt /grant:r user:R"
+    },
+    {
+        "linux": "chown",
+        "powershell": "icacls / Set-Acl",
+        "description": "Alterar proprietário do arquivo",
+        "example": "icacls arquivo.txt /setowner user"
+    },
+    {
+        "linux": "cp",
+        "powershell": "cp",
+        "description": "Copiar arquivos/diretórios",
+        "example": "cp origem destino"
+    },
+    {
+        "linux": "curl",
+        "powershell": "iwr",
+        "description": "Baixar arquivos da web",
+        "example": "iwr -Uri URL -OutFile arquivo"
+    },
+    {
+        "linux": "df",
+        "powershell": "Get-Volume",
+        "description": "Mostrar espaço em disco",
+        "example": "Get-Volume"
+    },
+    {
+        "linux": "diff",
+        "powershell": "Compare-Object",
+        "description": "Comparar arquivos",
+        "example": "Compare-Object (gc a1) (gc a2)"
+    },
+    {
+        "linux": "echo",
+        "powershell": "echo / Write-Output",
+        "description": "Exibir texto",
+        "example": "echo \"Texto\""
+    },
+    {
+        "linux": "find",
+        "powershell": "Get-ChildItem",
+        "description": "Procurar arquivos/diretórios",
+        "example": "ls -r | ? { $_.Name -like \"*.txt\" }"
+    },
+    {
+        "linux": "grep",
+        "powershell": "sls",
+        "description": "Filtrar texto",
+        "example": "gc arquivo.txt | sls \"palavra\""
+    },
+    {
+        "linux": "kill",
+        "powershell": "Stop-Process",
+        "description": "Encerrar processos",
+        "example": "Stop-Process -Id 1234"
+    },
+    {
+        "linux": "ln",
+        "powershell": "New-Item",
+        "description": "Criar link simbólico",
+        "example": "New-Item -ItemType SymbolicLink"
+    },
+    {
+        "linux": "ls",
+        "powershell": "ls / Get-ChildItem",
+        "description": "Listar arquivos/diretórios",
+        "example": "ls"
+    },
+    {
+        "linux": "man",
+        "powershell": "Get-Help",
+        "description": "Manual de comandos",
+        "example": "Get-Help comando"
+    },
+    {
+        "linux": "mkdir",
+        "powershell": "mkdir",
+        "description": "Criar diretório",
+        "example": "mkdir pasta"
+    },
+    {
+        "linux": "mv",
+        "powershell": "mv",
+        "description": "Mover/renomear arquivos",
+        "example": "mv origem destino"
+    },
+    {
+        "linux": "nano",
+        "powershell": "notepad",
+        "description": "Editor de texto simples",
+        "example": "notepad arquivo.txt"
+    },
+    {
+        "linux": "ps",
+        "powershell": "ps / Get-Process",
+        "description": "Listar processos",
+        "example": "ps"
+    },
+    {
+        "linux": "pwd",
+        "powershell": "pwd",
+        "description": "Mostrar diretório atual",
+        "example": "pwd"
+    },
+    {
+        "linux": "rm",
+        "powershell": "rm",
+        "description": "Remover arquivos/diretórios",
+        "example": "rm arquivo.txt"
+    },
+    {
+        "linux": "rmdir",
+        "powershell": "rmdir",
+        "description": "Remover diretório vazio",
+        "example": "rmdir pasta"
+    },
+    {
+        "linux": "scp",
+        "powershell": "scp",
+        "description": "Copiar arquivos via SSH",
+        "example": "scp arquivo user@host:/caminho"
+    },
+    {
+        "linux": "ssh",
+        "powershell": "ssh",
+        "description": "Conectar via SSH",
+        "example": "ssh user@host"
+    },
+    {
+        "linux": "sudo",
+        "powershell": "PowerShell Admin",
+        "description": "Executar como administrador",
+        "example": "Abrir PowerShell como Admin"
+    },
+    {
+        "linux": "tail",
+        "powershell": "gc -Tail",
+        "description": "Exibir final de arquivo",
+        "example": "gc arquivo.txt -Tail 10"
+    },
+    {
+        "linux": "tar",
+        "powershell": "Compress-Archive",
+        "description": "Compactar/descompactar arquivos",
+        "example": "Compress-Archive pasta arquivo.zip"
+    },
+    {
+        "linux": "top",
+        "powershell": "Get-Process",
+        "description": "Monitorar processos",
+        "example": "ps | sort CPU -Descending"
+    },
+    {
+        "linux": "touch",
+        "powershell": "New-Item",
+        "description": "Criar arquivo vazio",
+        "example": "New-Item arquivo.txt"
+    },
+    {
+        "linux": "unzip",
+        "powershell": "Expand-Archive",
+        "description": "Descompactar arquivos",
+        "example": "Expand-Archive arquivo.zip"
+    },
+    {
+        "linux": "wget",
+        "powershell": "iwr",
+        "description": "Baixar arquivos da web",
+        "example": "iwr -Uri URL -OutFile arquivo"
+    },
+    {
+        "linux": "which",
+        "powershell": "gcm",
+        "description": "Localizar comando",
+        "example": "gcm comando"
+    },
+    {
+        "linux": "whoami",
+        "powershell": "whoami",
+        "description": "Mostrar usuário atual",
+        "example": "whoami"
+    },
+    {
+        "linux": "",
+        "powershell": "Clear-Host",
+        "description": "Limpar a tela",
+        "example": "cls"
+    },
+    {
+        "linux": "",
+        "powershell": "Get-History",
+        "description": "Ver histórico de comandos",
+        "example": "history"
+    },
+    {
+        "linux": "",
+        "powershell": "Invoke-Command",
+        "description": "Executar comando remoto",
+        "example": "icm -ComputerName host { comando }"
+    },
+    {
+        "linux": "",
+        "powershell": "Test-Connection",
+        "description": "Testar conexão (ping)",
+        "example": "Test-Connection host"
+    },
+    {
+        "linux": "",
+        "powershell": "Get-Service",
+        "description": "Listar serviços",
+        "example": "gsv"
+    },
+    {
+        "linux": "",
+        "powershell": "Start-Service",
+        "description": "Iniciar serviço",
+        "example": "ssv serviço"
+    },
+    {
+        "linux": "",
+        "powershell": "Stop-Service",
+        "description": "Parar serviço",
+        "example": "spsv serviço"
+    }
+]
